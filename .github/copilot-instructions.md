@@ -13,7 +13,7 @@
 4. **Immutability** — Always create new objects, never mutate existing ones
 5. **Plan Before Execute** — Plan complex features before writing code
 
-
+<!-- 
 ## Agent Orchestration
 
 Use agents proactively without user prompt:
@@ -37,7 +37,7 @@ Launch 3 agents in parallel:
 
 # BAD: Sequential when unnecessary
 First agent 1, then agent 2, then agent 3
-```
+``` -->
 
 ## Security Guidelines
 
